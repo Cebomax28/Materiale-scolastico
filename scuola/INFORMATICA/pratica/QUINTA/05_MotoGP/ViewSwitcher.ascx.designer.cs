@@ -7,7 +7,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace _05_MotoGP {
+namespace _05_MotoGP_20232024 {
     
     
     public partial class ViewSwitcher {

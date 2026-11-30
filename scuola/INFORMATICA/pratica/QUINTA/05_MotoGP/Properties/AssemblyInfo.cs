@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // Le informazioni generali relative a un assembly sono controllate dal seguente 
 // set di attributi. Modificare i valori di questi attributi per modificare le informazioni
 // associate a un assembly.
-[assembly: AssemblyTitle("_05_MotoGP")]
+[assembly: AssemblyTitle("_05_MotoGP_20232024")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("_05_MotoGP")]
+[assembly: AssemblyProduct("_05_MotoGP_20232024")]
 [assembly: AssemblyCopyright("Copyright ©  2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // Se il progetto viene esposto a COM, il GUID seguente verrà utilizzato per creare l'ID della libreria dei tipi
-[assembly: Guid("fa4911f8-991a-4292-be8d-c19b775ac7f1")]
+[assembly: Guid("4f5179aa-ca4d-4327-ade7-f2ed6c9a26a9")]
 
 // Le informazioni sulla versione di un assembly sono costituite dai quattro valori seguenti:
 //

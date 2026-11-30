@@ -7,7 +7,7 @@ using System.Web.UI;
 using System.Web.UI.WebControls;
 using Microsoft.AspNet.FriendlyUrls.Resolvers;
 
-namespace _05_MotoGP
+namespace _05_MotoGP_20232024
 {
     public partial class ViewSwitcher : System.Web.UI.UserControl
     {

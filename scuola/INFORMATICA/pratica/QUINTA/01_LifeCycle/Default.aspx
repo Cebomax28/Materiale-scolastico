@@ -7,7 +7,6 @@
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <title>Ciclo di vita della pagina ASP.NET</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-
     <style>
         /* ─── Stile per il pannello di log degli eventi ──────────────── */
         .evento {
@@ -117,8 +116,8 @@
                             <b>Log eventi – questa richiesta HTTP</b>
                         </div>
                         <div class="card-body p-2">
-                            <%--
-                                ASP: LITERAL
+                            <%--  
+                                ASP:LITERAL
                             --%>
                             <asp:Literal ID="ltlLog" runat="server" />
 
@@ -149,23 +148,24 @@
                             <div class="mb-2">
                                 <label class="form-label fw-semibold small">Il tuo nome:</label>
                                 <%--
-                                    ASP: TEXTBOX
+                                  ASP:TEXTBOX     
                                 --%>
-                                <asp:Textbox runat="server" ID="txtNome" CssClass="form-control form-control-sm" placeholder="Marco Rossi" />
-
-                               
+                               <asp:TextBox 
+                                   runat="server" ID="txtNome" CssClass="form-control form-control-sm"
+                                   placeholder="Marco Rossi"
+                                   />
                             </div>
-                            <%--
-                                ASP: BUTTON
+                            <%-- 
+                                ASP:BUTTON    
                             --%>
-                            <asp:Button runat="server" ID="btnInvia" Text="Invia (genera PostBack)" CssClass="btn btn-success" OnClick="btnInvia_Click"/>
-
+                                <asp:Button runat="server" ID="btnInvia" Text="Invia (genera PostBack)"
+                                   CssClass="btn btn-success" OnClick="btnInvia_Click" />
                             <div class="mt-2 p-2 bg-light rounded border">
                                 <small class="text-muted d-block">Risposta del server:</small>
-                                <%--
-                                    ASP: LABEL
+                                <%-- 
+                                    ASP:LABEL    
                                 --%>
-                                <asp:Label runat="server" ID="lblRisposta" CssClass="sw-semibold" />
+                                <asp:Label runat="server" ID="lblRisposta" CssClass="fw-semibold" />
                             </div>
                         </div>
                     </div>

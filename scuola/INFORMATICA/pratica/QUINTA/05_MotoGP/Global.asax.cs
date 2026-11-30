@@ -8,7 +8,7 @@ using System.Web.Routing;
 using System.Web.Security;
 using System.Web.SessionState;
 
-namespace _05_MotoGP
+namespace _05_MotoGP_20232024
 {
     public class Global : HttpApplication
     {

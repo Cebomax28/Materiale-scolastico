@@ -5,7 +5,7 @@ using System.Web.Mvc;
 using System.Web.Routing;
 using Microsoft.AspNet.FriendlyUrls;
 
-namespace _05_MotoGP
+namespace _05_MotoGP_20232024
 {
     public static class RouteConfig
     {

@@ -5,7 +5,7 @@ using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
 
-namespace _05_MotoGP
+namespace _05_MotoGP_20232024
 {
     public partial class _Default : Page
     {

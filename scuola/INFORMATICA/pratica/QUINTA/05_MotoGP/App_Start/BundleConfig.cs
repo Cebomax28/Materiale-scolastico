@@ -5,7 +5,7 @@ using System.Web;
 using System.Web.Optimization;
 using System.Web.UI;
 
-namespace _05_MotoGP
+namespace _05_MotoGP_20232024
 {
     public class BundleConfig
     {

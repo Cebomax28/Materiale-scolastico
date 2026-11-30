@@ -1,26 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\m.cebotari.3506\\Desktop\\Materiale-scolastico\\scuola\\INFORMATICA\\pratica\\QUINTA\\02_FormValidation\\",
+  "WorkspaceRootPath": "C:\\Users\\marco.paschetta\\Desktop\\5BINF\\02_FormValidation\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CD9E155D-5417-44B5-90B2-933F99B25BBD}|02_FormValidation.csproj|c:\\users\\m.cebotari.3506\\desktop\\materiale-scolastico\\scuola\\informatica\\pratica\\quinta\\02_formvalidation\\conferma.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{CD9E155D-5417-44B5-90B2-933F99B25BBD}|02_FormValidation.csproj|solutionrelative:conferma.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+      "AbsoluteMoniker": "D:0:0:{795F5F78-DAA6-4E4C-B31D-21F5B2F61D13}|02_FormValidation.csproj|c:\\users\\marco.paschetta\\desktop\\5binf\\02_formvalidation\\conferma.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{795F5F78-DAA6-4E4C-B31D-21F5B2F61D13}|02_FormValidation.csproj|solutionrelative:conferma.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CD9E155D-5417-44B5-90B2-933F99B25BBD}|02_FormValidation.csproj|c:\\users\\m.cebotari.3506\\desktop\\materiale-scolastico\\scuola\\informatica\\pratica\\quinta\\02_formvalidation\\iscrizione.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{CD9E155D-5417-44B5-90B2-933F99B25BBD}|02_FormValidation.csproj|solutionrelative:iscrizione.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+      "AbsoluteMoniker": "D:0:0:{795F5F78-DAA6-4E4C-B31D-21F5B2F61D13}|02_FormValidation.csproj|c:\\users\\marco.paschetta\\desktop\\5binf\\02_formvalidation\\iscrizione.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{795F5F78-DAA6-4E4C-B31D-21F5B2F61D13}|02_FormValidation.csproj|solutionrelative:iscrizione.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CD9E155D-5417-44B5-90B2-933F99B25BBD}|02_FormValidation.csproj|c:\\users\\m.cebotari.3506\\desktop\\materiale-scolastico\\scuola\\informatica\\pratica\\quinta\\02_formvalidation\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD9E155D-5417-44B5-90B2-933F99B25BBD}|02_FormValidation.csproj|solutionrelative:global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{795F5F78-DAA6-4E4C-B31D-21F5B2F61D13}|02_FormValidation.csproj|C:\\Users\\marco.paschetta\\Desktop\\5BINF\\02_FormValidation\\conferma.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{795F5F78-DAA6-4E4C-B31D-21F5B2F61D13}|02_FormValidation.csproj|solutionrelative:conferma.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CD9E155D-5417-44B5-90B2-933F99B25BBD}|02_FormValidation.csproj|c:\\users\\m.cebotari.3506\\desktop\\materiale-scolastico\\scuola\\informatica\\pratica\\quinta\\02_formvalidation\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CD9E155D-5417-44B5-90B2-933F99B25BBD}|02_FormValidation.csproj|solutionrelative:default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CD9E155D-5417-44B5-90B2-933F99B25BBD}|02_FormValidation.csproj|c:\\users\\m.cebotari.3506\\desktop\\materiale-scolastico\\scuola\\informatica\\pratica\\quinta\\02_formvalidation\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{CD9E155D-5417-44B5-90B2-933F99B25BBD}|02_FormValidation.csproj|solutionrelative:default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+      "AbsoluteMoniker": "D:0:0:{795F5F78-DAA6-4E4C-B31D-21F5B2F61D13}|02_FormValidation.csproj|c:\\users\\marco.paschetta\\desktop\\5binf\\02_formvalidation\\iscrizione.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{795F5F78-DAA6-4E4C-B31D-21F5B2F61D13}|02_FormValidation.csproj|solutionrelative:iscrizione.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,66 +31,53 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Conferma.aspx",
-              "DocumentMoniker": "C:\\Users\\m.cebotari.3506\\Desktop\\Materiale-scolastico\\scuola\\INFORMATICA\\pratica\\QUINTA\\02_FormValidation\\Conferma.aspx",
-              "RelativeDocumentMoniker": "Conferma.aspx",
-              "ToolTip": "C:\\Users\\m.cebotari.3506\\Desktop\\Materiale-scolastico\\scuola\\INFORMATICA\\pratica\\QUINTA\\02_FormValidation\\Conferma.aspx",
-              "RelativeToolTip": "Conferma.aspx",
-              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-09-30T10:36:44.111Z",
+              "Title": "Conferma.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\marco.paschetta\\Desktop\\5BINF\\02_FormValidation\\Conferma.aspx.cs",
+              "RelativeDocumentMoniker": "Conferma.aspx.cs",
+              "ToolTip": "C:\\Users\\marco.paschetta\\Desktop\\5BINF\\02_FormValidation\\Conferma.aspx.cs",
+              "RelativeToolTip": "Conferma.aspx.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCAAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T11:25:40.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Iscrizione.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\marco.paschetta\\Desktop\\5BINF\\02_FormValidation\\Iscrizione.aspx.cs",
+              "RelativeDocumentMoniker": "Iscrizione.aspx.cs",
+              "ToolTip": "C:\\Users\\marco.paschetta\\Desktop\\5BINF\\02_FormValidation\\Iscrizione.aspx.cs",
+              "RelativeToolTip": "Iscrizione.aspx.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswCcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T10:48:44.952Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Iscrizione.aspx",
-              "DocumentMoniker": "C:\\Users\\m.cebotari.3506\\Desktop\\Materiale-scolastico\\scuola\\INFORMATICA\\pratica\\QUINTA\\02_FormValidation\\Iscrizione.aspx",
+              "DocumentMoniker": "C:\\Users\\marco.paschetta\\Desktop\\5BINF\\02_FormValidation\\Iscrizione.aspx",
               "RelativeDocumentMoniker": "Iscrizione.aspx",
-              "ToolTip": "C:\\Users\\m.cebotari.3506\\Desktop\\Materiale-scolastico\\scuola\\INFORMATICA\\pratica\\QUINTA\\02_FormValidation\\Iscrizione.aspx",
+              "ToolTip": "C:\\Users\\marco.paschetta\\Desktop\\5BINF\\02_FormValidation\\Iscrizione.aspx",
               "RelativeToolTip": "Iscrizione.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-09-30T10:36:23.665Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Default.aspx.cs",
-              "DocumentMoniker": "C:\\Users\\m.cebotari.3506\\Desktop\\Materiale-scolastico\\scuola\\INFORMATICA\\pratica\\QUINTA\\02_FormValidation\\Default.aspx.cs",
-              "RelativeDocumentMoniker": "Default.aspx.cs",
-              "ToolTip": "C:\\Users\\m.cebotari.3506\\Desktop\\Materiale-scolastico\\scuola\\INFORMATICA\\pratica\\QUINTA\\02_FormValidation\\Default.aspx.cs",
-              "RelativeToolTip": "Default.aspx.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-30T10:31:30.015Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Default.aspx",
-              "DocumentMoniker": "C:\\Users\\m.cebotari.3506\\Desktop\\Materiale-scolastico\\scuola\\INFORMATICA\\pratica\\QUINTA\\02_FormValidation\\Default.aspx",
-              "RelativeDocumentMoniker": "Default.aspx",
-              "ToolTip": "C:\\Users\\m.cebotari.3506\\Desktop\\Materiale-scolastico\\scuola\\INFORMATICA\\pratica\\QUINTA\\02_FormValidation\\Default.aspx",
-              "RelativeToolTip": "Default.aspx",
-              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-09-30T10:29:30.059Z",
+              "WhenOpened": "2026-09-30T10:38:37.867Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Global.asax.cs",
-              "DocumentMoniker": "C:\\Users\\m.cebotari.3506\\Desktop\\Materiale-scolastico\\scuola\\INFORMATICA\\pratica\\QUINTA\\02_FormValidation\\Global.asax.cs",
-              "RelativeDocumentMoniker": "Global.asax.cs",
-              "ToolTip": "C:\\Users\\m.cebotari.3506\\Desktop\\Materiale-scolastico\\scuola\\INFORMATICA\\pratica\\QUINTA\\02_FormValidation\\Global.asax.cs",
-              "RelativeToolTip": "Global.asax.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-30T10:17:33.267Z",
+              "Title": "Conferma.aspx",
+              "DocumentMoniker": "C:\\Users\\marco.paschetta\\Desktop\\5BINF\\02_FormValidation\\Conferma.aspx",
+              "RelativeDocumentMoniker": "Conferma.aspx",
+              "ToolTip": "C:\\Users\\marco.paschetta\\Desktop\\5BINF\\02_FormValidation\\Conferma.aspx",
+              "RelativeToolTip": "Conferma.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-09-30T10:36:31.22Z",
               "EditorCaption": ""
             }
           ]
