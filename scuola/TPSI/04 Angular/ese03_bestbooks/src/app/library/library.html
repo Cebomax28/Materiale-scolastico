@@ -1,0 +1,40 @@
+<h2>Books List:</h2>
+<div class="controls">
+    <label class="checkbox-label">
+      <input type="checkbox" [(ngModel)]="showPages"/>
+      Show Pages
+    </label>
+
+    <div class="filter-group">
+      <label for="countrySelect">Filter by Country:</label>
+      <select id="countrySelect" [(ngModel)]="selectedCountry">
+        <option value="">All Countries</option>
+        @for(country of countryList; track $index){
+          <option value="{{country}}">{{country}}</option>
+        }
+      </select>
+    </div>
+    <table class="books-table">
+      <thead>
+        <tr>
+          <th>Author</th>
+          <th>Title</th>
+          <th>Country</th>
+          <th>Year</th>
+          @if (showPages){
+            <th>Pages</th>
+          }
+        </tr>
+      </thead>
+      <tbody>
+        @for(book of bookList; track $index){
+          @if(book.country == selectedCountry || selectedCountry == ""){
+              <tr app-book [book]="book" [showPages]="showPages" (deletedBookEvent)="onRemoveBook($event)" [ngStyle]="{'background-color': book.country == 'Italy' ? 'cyan' : ''}">
+              </tr>
+              <!-- $event è una parola chaive di angular. Fa propagare i parametri. In questo caso book.title -->
+          }
+        }
+      </tbody>
+    </table>
+  </div>
+
